@@ -9,6 +9,8 @@ work as usual.
 
 ## Install
 
+On NyxOS, Browser comes with the system. On Omarchy:
+
 ```sh
 curl -fsSL https://raw.githubusercontent.com/design-nexus/nyx-browser/main/install.sh | bash
 ```
@@ -16,7 +18,7 @@ curl -fsSL https://raw.githubusercontent.com/design-nexus/nyx-browser/main/insta
 Add `bash -s -- --default` in place of `bash` to make it your default browser. To remove it, run
 the same line with `uninstall.sh` in place of `install.sh`. Your profile stays unless you add
 `--purge`. The installer downloads the latest release and checks its SHA-256; building the native
-host needs Rust. On NyxOS, Browser comes from nyx-packages.
+host needs Rust.
 
 ## What it does
 
